@@ -1,0 +1,15 @@
+{
+  "draft": true,
+  "unsigned": true,
+  "note": "Draft from credit-check run 2026-12-08. NOT a release. Not signed. Maintainer reviews, edits guidance.json and signs. confidence: confirmed = 2+ agreeing sources or official; otherwise unconfirmed.",
+  "checkedOn": "2026-12-08",
+  "films": [
+    {"title": "Spider-Man: (Brand New) Brand New Day (extended cut re-release)", "tmdbId": 969681, "release": "2026-12-04", "runtimeMinutes": 152, "runtimeConfidence": "unconfirmed", "creditScenes": {"count": 3, "placement": "unknown (original scene is the last; 2 new post-credits scenes)", "confidence": "confirmed-count"}, "supersedesLiveData": "live data has 145 min and 1 end-of-credits scene (original cut)"},
+    {"title": "Violent Night 2", "tmdbId": 1078446, "release": "2026-12-04", "runtimeMinutes": 110, "runtimeConfidence": "confirmed", "creditScenes": {"count": null, "confidence": "unconfirmed", "note": "sources disagree: RunPee lists Post-credit Yes; another source says only a montage in the credits"}},
+    {"title": "Zero A.D.: The Birth of Christ", "release": "2026-12-11", "runtimeMinutes": 115, "runtimeConfidence": "unconfirmed", "creditScenes": {"count": null, "confidence": "unconfirmed", "note": "no data yet, not released"}},
+    {"title": "Project Hail Mary (IMAX return)", "release": "2026-12-11", "runtimeMinutes": 156, "runtimeConfidence": "unconfirmed", "creditScenes": {"count": 0, "confidence": "confirmed", "note": "audio-only tag of about 2 seconds at very end of credits"}},
+    {"title": "The Odyssey (re-release)", "release": "2026-12-11", "runtimeMinutes": 172, "runtimeConfidence": "unconfirmed", "creditScenes": {"count": 0, "confidence": "confirmed"}},
+    {"title": "Avengers: Doomsday", "tmdbId": 1003596, "release": "2026-12-18", "runtimeMinutes": 150, "runtimeConfidence": "confirmed", "creditsMinutesApprox": 13, "creditScenes": {"count": null, "confidence": "unconfirmed", "note": "not released; only unreliable rumors"}},
+    {"title": "Dune: Part Three", "release": "2026-12-18", "runtimeMinutes": 151, "runtimeConfidence": "unconfirmed", "creditScenes": {"count": null, "confidence": "unconfirmed", "note": "not released; prior films had none"}}
+  ]
+}
