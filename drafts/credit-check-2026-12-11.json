@@ -1,0 +1,14 @@
+{
+  "note": "UNSIGNED DRAFT for owner review. Not a data release. Compared to dataVersion 2026-12-08.11.",
+  "checked": "2026-12-11",
+  "films": [
+    {"title":"Zero A.D.: The Birth of Christ","runtimeMinutes":115,"creditScenes":0,"confidence":"unconfirmed","sources":["https://runpee.com/?p=37343"]},
+    {"title":"Violent Night 2","runtimeMinutes":110,"creditScenes":"disputed (RunPee yes vs one article no)","confidence":"unconfirmed","sources":["https://runpee.com/?p=37343","https://www.altbollywood.com/post/violent-night-2-ending-explained-how-santa-gets-his-magic-back-post-credits-check"]},
+    {"title":"Avengers: Doomsday","runtimeMinutes":150,"creditScenes":"unknown until Dec 18","confidence":"runtime confirmed (director)","sources":["https://lrmonline.com/news/avengers-doomsday-runtime-confirmed-review-embargo-details-plus-leaked-spider-man-doomsday-scene/"]},
+    {"title":"Clayface","runtimeMinutes":108,"creditScenes":0,"confidence":"confirmed","sources":["https://www.slashfilm.com/2291570/clayface-movie-post-credits-scene-guide/","https://www.gamesradar.com/entertainment/horror-movies/does-clayface-have-a-post-credits-scene/"]},
+    {"title":"Spider-Man: Brand New Day (Extended Cut)","runtimeMinutes":152,"creditScenes":3,"confidence":"count confirmed, runtime unconfirmed","sources":["https://brobible.com/culture/article/spider-man-brand-new-brand-new-day-post-credit-scenes/"]},
+    {"title":"Project Hail Mary (IMAX return)","runtimeMinutes":156,"creditScenes":0,"confidence":"confirmed","sources":["https://www.slashfilm.com/2127147/ryan-gosling-project-hail-mary-post-credits-scene-guide"]},
+    {"title":"The Odyssey (re-release)","runtimeMinutes":172,"creditScenes":0,"confidence":"confirmed","sources":["https://slashfilm.com/2212451/christopher-nolan-the-odyssey-post-credits-scene-spoiler-free-guide/"]},
+    {"title":"Dune: Part Three","runtimeMinutes":151,"creditScenes":"unknown","confidence":"unconfirmed","sources":["https://www.slashfilm.com/2306919/dune-part-three-runtime/"]}
+  ]
+}
