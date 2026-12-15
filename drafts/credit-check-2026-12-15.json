@@ -1,0 +1,14 @@
+{
+  "note": "UNSIGNED DRAFT for owner review. Not a data release. Compared to dataVersion 2026-12-14.12. guidance.json untouched.",
+  "checked": "2026-12-15",
+  "films": [
+    {"title":"Dune: Part Three","runtimeMinutes":151,"creditScenes":0,"confidence":"unconfirmed (film unreleased; 2 articles agree no scenes, runtime from IFCO only)","sources":["https://slashfilm.com/2333629/dune-part-three-post-credits-scene-guide","https://comicbookmovie.com/sci_fi/dune/does-dune-part-three-feature-a-post-credits-scene-heres-your-spoiler-free-answer-a231475","https://www.slashfilm.com/2306919/dune-part-three-runtime/"]},
+    {"title":"Avengers: Doomsday","runtimeMinutes":151,"creditScenes":"more than one reported, count unknown","confidence":"runtime confirmed (BBFC); scenes unconfirmed","sources":["https://www.9to5marvel.com/how-long-is-avengers-doomsday-runtime/","https://fictionhorizon.com/the-russo-brothers-warn-fans-not-to-leave-avengers-doomsday-early/"]},
+    {"title":"Spider-Man: (Brand New) Brand New Day (Extended Cut)","runtimeMinutes":152,"creditScenes":3,"confidence":"count confirmed, runtime unconfirmed","sources":["https://thedirect.com/article/spider-man-brand-new-day-extended-cut-release-date-title-runtime","https://brobible.com/culture/article/spider-man-brand-new-brand-new-day-post-credit-scenes/"]},
+    {"title":"Violent Night 2","runtimeMinutes":110,"creditScenes":"disputed (RunPee yes vs one article no)","confidence":"unconfirmed","sources":["https://runpee.com/?p=37343"]},
+    {"title":"Zero A.D.: The Birth of Christ","runtimeMinutes":115,"creditScenes":0,"confidence":"unconfirmed","sources":["https://runpee.com/?p=37343"]},
+    {"title":"Clayface","runtimeMinutes":108,"creditScenes":0,"confidence":"confirmed","sources":["https://www.slashfilm.com/2291570/clayface-movie-post-credits-scene-guide/","https://www.gamesradar.com/entertainment/horror-movies/does-clayface-have-a-post-credits-scene/"]},
+    {"title":"The Angry Birds Movie 3","runtimeMinutes":98,"creditScenes":"unknown (unreleased)","confidence":"unconfirmed","sources":["https://www.marcustheatres.com/movies/the-angry-birds-movie-3-HO00008119"]},
+    {"title":"Jumanji: Open World","runtimeMinutes":121,"creditScenes":"unknown (unreleased)","confidence":"unconfirmed","sources":["https://www.marcustheatres.com/movies/jumanji-open-world-HO00008121"]}
+  ]
+}
