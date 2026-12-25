@@ -1,0 +1,82 @@
+{
+  "_comment": "DRAFT ONLY, unsigned, not a data release. Do not merge into guidance.json without Mac-thread review and signing. tmdbId null = not yet looked up; Jumanji/Angry Birds ids taken from orangebot.ai URLs, verify. Checked 2026-12-25.",
+  "entries": [
+    {
+      "tmdbId": 1260649,
+      "title": "Jumanji: Open World",
+      "runtimeMinutes": 121,
+      "breaks": {
+        "status": "unavailable",
+        "windows": [],
+        "source": ""
+      },
+      "credits": {
+        "status": "provisional",
+        "sceneDuringOrAfterCredits": null,
+        "midCreditsScene": null,
+        "postCreditsScene": false,
+        "source": "3 public sources (after-credits none), reviewed 2026-12-25; mid-credits not stated; runtime 121 (3 sources) vs 126 (1)"
+      },
+      "note": null
+    },
+    {
+      "tmdbId": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "runtimeMinutes": 98,
+      "breaks": {
+        "status": "unavailable",
+        "windows": [],
+        "source": ""
+      },
+      "credits": {
+        "status": "provisional",
+        "sceneDuringOrAfterCredits": true,
+        "midCreditsScene": true,
+        "postCreditsScene": true,
+        "source": "4 public sources agree on during+after; count 3 vs 2 disagrees; runtime 96 vs 98; reviewed 2026-12-25"
+      },
+      "note": null
+    },
+    {
+      "tmdbId": null,
+      "title": "Dune: Part Three",
+      "runtimeMinutes": 151,
+      "breaks": {
+        "status": "unavailable",
+        "windows": [],
+        "source": ""
+      },
+      "credits": {
+        "status": "verified",
+        "sceneDuringOrAfterCredits": false,
+        "midCreditsScene": false,
+        "postCreditsScene": false,
+        "source": "3 sources, reviewed 2026-12-18; runtime 150 vs 151"
+      },
+      "note": null
+    },
+    {
+      "tmdbId": null,
+      "title": "Clayface",
+      "runtimeMinutes": 108,
+      "breaks": {
+        "status": "unavailable",
+        "windows": [],
+        "source": ""
+      },
+      "credits": {
+        "status": "verified",
+        "sceneDuringOrAfterCredits": false,
+        "midCreditsScene": false,
+        "postCreditsScene": false,
+        "source": "confirmed in 2026-12-18/22 credit checks"
+      },
+      "note": null
+    }
+  ],
+  "doomsdayNoteUpdate": {
+    "tmdbId": 1003596,
+    "displayNote": "Mid-credits tribute; final scene after all credits (all screens as of Dec 21, check your theater)",
+    "status": "provisional"
+  }
+}
