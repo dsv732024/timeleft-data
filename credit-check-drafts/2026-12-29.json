@@ -1,0 +1,17 @@
+{
+  "_comment": "DRAFT ONLY, unsigned, not a data release. Do not merge into guidance.json without Mac-thread review and signing. Checked 2026-12-29 against live release 2026-12-25.17.",
+  "entries": [
+    {
+      "tmdbId": 1260649,
+      "title": "Jumanji: Open World",
+      "runtimeMinutes": 121,
+      "credits": {
+        "status": "provisional",
+        "sceneDuringOrAfterCredits": false,
+        "midCreditsScene": false,
+        "postCreditsScene": false,
+        "source": "after-credits none: 3 public sources; mid-credits none: 1 source (RunPee yes/no only); reviewed 2026-12-29"
+      }
+    }
+  ]
+}
